@@ -5,7 +5,7 @@
 在互相独立的计算机上运行 AI，无需由中央服务器控制网络。
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 intelligence up
 ```
@@ -19,14 +19,14 @@ Intelligence Network 是一个 Rust 单文件二进制程序，可将计算机�
 支持 Linux、macOS 和 Windows（x86_64 与 arm64；Windows arm64 需从源码构建）。安装程序从 GitHub Releases 下载发布二进制及校验和，验证后将一个文件安装到 `~/.local/bin`，不安装其他组件。
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
 Windows PowerShell：
 
 ```powershell
-irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex
 ```
 
 ```bash
@@ -87,13 +87,13 @@ Capabilities 是声明。信任是本地且基于证据的：节点分别记录�
 ### 发布二进制
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 ```
 
 Windows PowerShell：
 
 ```powershell
-irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex
 ```
 
 使用 `INTELLIGENCE_VERSION=v1.0.0` 固定版本，或镜像发布文件并设置 `INTELLIGENCE_RELEASE_BASE_URL`。如果校验和不匹配或压缩包包含不安全路径，安装程序会拒绝安装。
@@ -103,7 +103,7 @@ irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/insta
 需要 Rust 1.85 或更新版本。
 
 ```bash
-git clone https://github.com/Cowde-Labs/intelligence-network
+git clone https://github.com/aspas-labs/intelligence-network
 cd intelligence-network
 cargo build --release -p intelligence-cli
 ./target/release/intelligence up

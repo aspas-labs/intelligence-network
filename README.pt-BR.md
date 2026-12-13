@@ -6,7 +6,7 @@ As cotas de compute também podem ser definidas por `INTELLIGENCE_SHARED_RAM_BYT
 Execute IA em máquinas independentes sem um servidor central no controle.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 intelligence up
 ```
@@ -20,14 +20,14 @@ Este não é um projeto de criptomoedas. Não há token, blockchain, staking ou 
 Linux, macOS e Windows (x86_64 e arm64; no Windows arm64, compilação a partir do código-fonte). O instalador baixa o binário de release e seu checksum do GitHub Releases, verifica o checksum e instala um único arquivo em `~/.local/bin`. Nenhum outro componente é instalado.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
 No Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex
 ```
 
 ```bash
@@ -88,13 +88,13 @@ o modelo precisa caber em um worker           NÃO
 ### Binário de release
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 ```
 
 No Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex
 ```
 
 Fixe uma versão com `INTELLIGENCE_VERSION=v1.0.0`, ou espelhe os artefatos e configure `INTELLIGENCE_RELEASE_BASE_URL`. O script recusa checksums incorretos e arquivos compactados com caminhos inseguros.
@@ -108,7 +108,7 @@ Baixe o pacote `intelligence-network_1.0.0_amd64.deb` (ou `arm64` em ARM64) nos 
 Rust 1.85 ou mais recente.
 
 ```bash
-git clone https://github.com/Cowde-Labs/intelligence-network
+git clone https://github.com/aspas-labs/intelligence-network
 cd intelligence-network
 cargo build --release -p intelligence-cli
 ./target/release/intelligence up
