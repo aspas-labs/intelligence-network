@@ -79,7 +79,7 @@ if [[ "$os" == linux ]]; then
     printf 'Section: net\nPriority: optional\n'
     printf 'Architecture: %s\n' "$deb_arch"
     printf 'Maintainer: Cowde Labs <github@users.noreply.github.com>\n'
-    printf 'Homepage: https://github.com/Cowde-Labs/intelligence-network\n'
+    printf 'Homepage: https://github.com/aspas-labs/intelligence-network\n'
     if [[ -n "$glibc_min" ]]; then printf 'Depends: libc6 (>= %s)\n' "$glibc_min"; fi
     printf 'Description: decentralized compute node for the Intelligence Network\n'
     printf ' A small Rust node for contributing bounded CPU/GPU compute to a peer network.\n'

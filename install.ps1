@@ -15,7 +15,7 @@ if ($env:PROCESSOR_ARCHITECTURE -ne 'AMD64') {
 $artifactArch = 'windows-x86_64'
 $baseUrl = $env:INTELLIGENCE_RELEASE_BASE_URL
 if (-not $baseUrl) {
-    $baseUrl = "https://github.com/Cowde-Labs/intelligence-network/releases/download/$version"
+    $baseUrl = "https://github.com/aspas-labs/intelligence-network/releases/download/$version"
 }
 
 $artifact = "intelligence-network-$version-$artifactArch.zip"

@@ -26,7 +26,7 @@ case "$os:$machine" in
         ;;
     MINGW*|MSYS*|CYGWIN*|Windows*)
         echo "On Windows use install.ps1 instead:" >&2
-        echo "  irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex" >&2
+        echo "  irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex" >&2
         exit 2
         ;;
     *)
@@ -58,7 +58,7 @@ else
     exit 2
 fi
 
-base_url=${INTELLIGENCE_RELEASE_BASE_URL:-"https://github.com/Cowde-Labs/intelligence-network/releases/download/$version"}
+base_url=${INTELLIGENCE_RELEASE_BASE_URL:-"https://github.com/aspas-labs/intelligence-network/releases/download/$version"}
 artifact="intelligence-network-${version}-${artifact_arch}.tar.gz"
 checksum_asset="$artifact.sha256"
 tmp_dir=$(mktemp -d "${TMPDIR:-/tmp}/intelligence-install.XXXXXX")

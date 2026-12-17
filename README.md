@@ -7,7 +7,7 @@ Outbound bootstrap and known peer addresses are retried periodically with expone
 Run AI across independent machines without one central server controlling the network.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 intelligence up
 ```
@@ -30,14 +30,14 @@ checksum from GitHub Releases, verifies the checksum, and puts one file in
 `~/.local/bin`. Nothing else is installed.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex
 ```
 
 intelligence up              # create an identity, write a config, start the node in the background
@@ -143,13 +143,13 @@ model must fit on one worker         NO
 ### Release binary
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 ```
 
 On Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex
 ```
 
 Pin a version with `INTELLIGENCE_VERSION=v1.0.0`, or mirror the artifacts and
@@ -165,7 +165,7 @@ Download `intelligence-network_1.0.0_amd64.deb` (or the `arm64` package) from th
 Rust 1.85 or newer.
 
 ```bash
-git clone https://github.com/Cowde-Labs/intelligence-network
+git clone https://github.com/aspas-labs/intelligence-network
 cd intelligence-network
 cargo build --release -p intelligence-cli
 ./target/release/intelligence up

@@ -5,7 +5,7 @@
 Ejecuta IA en máquinas independientes sin un servidor central que controle la red.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 intelligence up
 ```
@@ -19,14 +19,14 @@ No es un proyecto de criptomonedas: no hay token, blockchain, staking ni marketp
 Linux, macOS y Windows (x86_64 y arm64; Windows arm64 se compila desde el código fuente). El instalador descarga el binario de release y su checksum de GitHub Releases, lo verifica e instala un único archivo en `~/.local/bin`. No instala nada más.
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 export PATH="$HOME/.local/bin:$PATH"
 ```
 
 En Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex
 ```
 
 ```bash
@@ -87,13 +87,13 @@ el modelo debe caber en un worker                 NO
 ### Binario de release
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.sh | sh
 ```
 
 En Windows (PowerShell):
 
 ```powershell
-irm https://raw.githubusercontent.com/Cowde-Labs/intelligence-network/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/aspas-labs/intelligence-network/main/install.ps1 | iex
 ```
 
 Fija una versión con `INTELLIGENCE_VERSION=v1.0.0`, o replica los artifacts y configura `INTELLIGENCE_RELEASE_BASE_URL`. El instalador rechaza checksums incorrectos y archivos comprimidos con rutas inseguras.
@@ -103,7 +103,7 @@ Fija una versión con `INTELLIGENCE_VERSION=v1.0.0`, o replica los artifacts y c
 Rust 1.85 o posterior.
 
 ```bash
-git clone https://github.com/Cowde-Labs/intelligence-network
+git clone https://github.com/aspas-labs/intelligence-network
 cd intelligence-network
 cargo build --release -p intelligence-cli
 ./target/release/intelligence up
